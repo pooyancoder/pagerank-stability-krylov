@@ -1,7 +1,11 @@
 # Mitigating Numerical Instability and Convergence Failure in PageRank Web Graph Centrality
 
 **Course:** Applied Linear Algebra (4051)  
-**Track:** Track 1 – Simulation & Coding (Model Flaw Detection & Refinement)
+**Track:** Track 1 – Simulation & Coding (Model Flaw Detection & Refinement)  
+**Team Members:**
+- **Amirali Fattahpasand** (Team Lead)
+- **Pooyan Mohsenian Ahangar**
+- **Ali Najjari**
 
 ## Overview
 
